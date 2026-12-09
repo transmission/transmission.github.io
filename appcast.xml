@@ -5,20 +5,20 @@
     <link>https://transmissionbt.com/appcast.xml</link>
     <description>Most recent version available.</description>
     <language>en</language>
-    <pubDate>Thu, 22 Oct 2026 21:46:59 -0400</pubDate>
+    <pubDate>Mon, 07 Dec 2026 18:10:10 -0500</pubDate>
 
     <item>
-      	<title>Transmission 4.1.4</title>
+      	<title>Transmission 4.1.5</title>
       	<link>https://transmissionbt.com</link>
       	<sparkle:releaseNotesLink>https://transmissionbt.com/appcast/releasenotes.html</sparkle:releaseNotesLink>
       	<sparkle:fullReleaseNotesLink>https://github.com/transmission/transmission/releases</sparkle:fullReleaseNotesLink>
-      	<sparkle:version>14718.1.499</sparkle:version>
-      	<sparkle:shortVersionString>4.1.4</sparkle:shortVersionString>
-      	<pubDate>Thu, 22 Oct 2026 21:46:59 -0400</pubDate>
+      	<sparkle:version>14718.1.599</sparkle:version>
+      	<sparkle:shortVersionString>4.1.5</sparkle:shortVersionString>
+      	<pubDate>Mon, 07 Dec 2026 18:10:10 -0500</pubDate>
       	<enclosure
-      	url="https://github.com/transmission/transmission/releases/download/4.1.4/Transmission-4.1.4.dmg"
-      	sparkle:edSignature="BTHT3d7KlXWYPvTBWoRlb7SFdih0v/vIsCvt4c44KJdvCOXOdX5p3BsrUr6AavYpP+r09Yslkbe7qySp5xREDw=="
-      	length="11545854"
+      	url="https://github.com/transmission/transmission/releases/download/4.1.5/Transmission-4.1.5.dmg"
+      	sparkle:edSignature="mw9aJpglf3cEUjOadFNrpuNK8GDltZTm61nN0QlCm5S7JH0mbH9a3ffrbyFzwS1bA7gI576W7g34sxjIAiCiBg=="
+      	length="11516315"
       	type="application/octet-stream"/>
       	<sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
     </item>
